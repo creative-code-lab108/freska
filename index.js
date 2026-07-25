@@ -10,7 +10,7 @@ const products = [
     name: "الصحاب",
     des: "2 فريسكا هوز + نوتيلا + 2 وافل ستيك + 15 قطعة بان كيك",
     image: "ashab.jpg",
-    oldPrice: ,
+oldPrice: null,
     newPrice: 200,
     category: "عروض",
     isOffer: true
@@ -21,7 +21,7 @@ const products = [
     name: "الفرفشة",
     des: "2 فريسكا نوتيلا + 15 قطعة بان كيك",
     image: "azoma.jpg",
-    oldPrice: ,
+oldPrice: null,
     newPrice: 100,
     category: "عروض",
     isOffer: true
@@ -32,7 +32,7 @@ const products = [
     name: "الهاتريك",
     des: "3 وافل فورسيزون",
     image: "hatrick.jpg",
-    oldPrice: ,
+oldPrice: null,
     newPrice: 250,
     category: "عروض",
     isOffer: true
@@ -52,7 +52,7 @@ const products = [
     name: "عرض اللمة",
     des: "4 فورسيزون ميكس + 2 وافل فورسيزون + 25 قطعة بان كيك ميكس",
     image: "offer-lamma.jpg",
-    oldPrice: , // أو حط السعر القديم لو موجود
+oldPrice: null,
     newPrice: 350,
     category: "عروض",
     isOffer: true
@@ -62,7 +62,7 @@ const products = [
     name: "عرض السهرة",
     des: "4 فورسيزون ميكس + 2 ميلك شيك + 20 قطعة بان كيك + 2 وافل ستيك",
     image: "offer-sohra.jpg",
-    oldPrice: ,
+oldPrice: null,
     newPrice: 380,
     category: "عروض",
     isOffer: true
